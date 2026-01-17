@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comparativa</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+<body class="bg-light">
+    <!-- Barra de navegación Bootstrap responsive - Componente visual enriquecido -->
+    <!-- Componentes: navbar, navbar-expand-lg, sticky-top, menú colapsable responsive -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="../index.html#introduccion">
+                <i class="fab fa-html5"></i> HISTORIA DEL HTML
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lineatiempo.html"><i class="fas fa-history"></i> Línea de Tiempo</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="comparativa.html"><i class="fas fa-chart-bar"></i> Comparativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ventajas.html"><i class="fas fa-thumbs-up"></i> Ventajas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-warning py-5 mb-5 border-bottom border-5 border-warning text-center">
+        <div class="container py-2">
+            <h1 class="display-4 fw-bold mb-4">Comparativa de Etiquetas</h1>
+            <p class="lead text-white">Del HTML tradicional a las mejores prácticas de HTML5.</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        
+        <section class="mb-4">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="alert alert-info shadow-sm border-0.5 d-flex align-items-center" role="alert">
+                        <i class="fas fa-info-circle fa-2x me-3"></i>
+                        <div>
+                            <strong>Filosofía de HTML5:</strong> Separación de responsabilidades. HTML para estructura, CSS para presentación y JavaScript para comportamiento.
+                        </div>
+                    </div>
+                    <p class="text-muted mt-4">
+                        Muchas etiquetas que mezclaban contenido con presentación fueron declaradas obsoletas. 
+                        A continuación, analizaremos los equivalentes modernos que ofrecen mejor semántica y accesibilidad.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h3 class="text-center mb-4 fw-bold">Ilustración Comparativa</h3>
+            
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0">
+                        <img src="https://www.hostinger.com/mx/tutoriales/wp-content/uploads/sites/39/2022/10/image-9.png" class="card-img-top rounded img-fluid" alt="Comparación HTML">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0">
+                        <img src="https://kinsta.com/wp-content/uploads/2022/06/html-5-chart.png" class="card-img-top rounded img-fluid" alt="Tabla HTML5">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="h3 fw-bold mb-4 text-primary border-bottom pb-2">1. Etiquetas Obsoletas vs Alternativas</h2>
+            <!-- Tabla responsiva Bootstrap con badges contextuales -->
+            <!-- Componentes: table-responsive, table, table-striped, badges (bg-danger, bg-warning, bg-info, bg-success) -->
+            <div class="table-responsive shadow-sm rounded">
+                <table class="table table-striped table-hover align-middle mb-0 bg-white">
+                    <thead class="table-warning">
+                        <tr>
+                            <th>
+                                Etiqueta Obsoleta 
+                                <span data-bs-toggle="tooltip" title="Etiquetas descontinuadas">
+                                    <i class="fas fa-info-circle text-danger"></i>
+                                </span>
+                            </th>
+                            <th>Propósito</th>
+                            <th>Alternativa HTML5/CSS</th>
+                            <th class="text-center">
+                                Razón 
+                                <span data-bs-toggle="tooltip" title="Motivos de deprecación">
+                                    <i class="fas fa-question-circle"></i>
+                                </span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>&lt;font&gt;</code><span class="badge bg-danger ms-2">Obsoleta</span></td>
+                            <td>Estilo de fuente</td>
+                            <td>CSS (font-family)</td>
+                            <td class="text-center"><span class="badge bg-info">Diseño</span></td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;center&gt;</code><span class="badge bg-danger ms-2">Obsoleta</span></td>
+                            <td>Centrar texto</td>
+                            <td>CSS (text-align)</td>
+                            <td class="text-center"><span class="badge bg-info">Diseño</span></td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;u&gt;</code><span class="badge bg-warning text-dark ms-2">Limitada</span></td>
+                            <td>Subrayado</td>
+                            <td><code>&lt;mark&gt;</code> o CSS</td>
+                            <td class="text-center"><span class="badge bg-warning text-dark">Semántica</span></td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;frameset&gt;</code><span class="badge bg-danger ms-2">Obsoleta</span></td>
+                            <td>Dividir pantalla</td>
+                            <td>CSS Grid / Flexbox</td>
+                            <td class="text-center"><span class="badge bg-success">Acceso</span></td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;acronym&gt;</code><span class="badge bg-danger ms-2">Obsoleta</span></td>
+                            <td>Acrónimos</td>
+                            <td><code>&lt;abbr&gt;</code></td>
+                            <td class="text-center"><span class="badge bg-warning text-dark">Semántica</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="h3 fw-bold mb-4 text-primary border-bottom pb-2">2. Atributos Reemplazados por CSS</h2>
+            <div class="table-responsive shadow-sm rounded">
+                <table class="table table-bordered table-hover bg-white mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Atributo Obsoleto</th>
+                            <th>Elemento</th>
+                            <th>Propiedad CSS Equivalente</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><code>align</code></td><td>Varios</td><td><code>text-align / vertical-align</code></td></tr>
+                        <tr><td><code>bgcolor</code></td><td>body, table</td><td><code>background-color</code></td></tr>
+                        <tr><td><code>border</code></td><td>img, table</td><td><code>border</code></td></tr>
+                        <tr><td><code>hspace / vspace</code></td><td>img</td><td><code>margin</code></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="h3 fw-bold mb-4 text-primary border-bottom pb-2">3. Nuevas Etiquetas Semánticas</h2>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="table-responsive shadow rounded">
+                        <table class="table table-hover table-bordered bg-white mb-0">
+                            <thead class="table-success">
+                                <tr>
+                                    <th>Nueva Etiqueta</th>
+                                    <th>Propósito Semántico</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><code>&lt;header&gt;</code></td><td>Encabezado de página o de una sección específica.</td></tr>
+                                <tr><td><code>&lt;nav&gt;</code></td><td>Contenedor para bloques de enlaces de navegación.</td></tr>
+                                <tr><td><code>&lt;main&gt;</code></td><td>Define el contenido principal y único del documento.</td></tr>
+                                <tr><td><code>&lt;article&gt;</code></td><td>Contenido independiente (posts, noticias).</td></tr>
+                                <tr><td><code>&lt;footer&gt;</code></td><td>Pie de página o de sección.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-5">
+            <div class="card bg-dark text-white p-4 shadow">
+                <h2 class="h3 fw-bold mb-4 text-warning">Beneficios de migrar a HTML5 moderno</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-transparent text-white border-secondary"><i class="fas fa-check-circle text-success me-2"></i> 
+                                <strong>SEO Mejorado:</strong> Google entiende mejor tu estructura.</li>
+                            <li class="list-group-item bg-transparent text-white border-secondary"><i class="fas fa-check-circle text-success me-2"></i> 
+                                <strong>Accesibilidad:</strong> Mejor lectura para discapacitados.</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-transparent text-white border-0">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <strong>Compatibilidad:</strong> Mejor soporte en navegadores modernos y cumplimiento con los estándares W3C actuales.
+                            </li>
+                            <li class="list-group-item bg-transparent text-white border-secondary"><i class="fas fa-check-circle text-success me-2"></i> 
+                                <strong>Rendimiento:</strong> Código más limpio y ligero.</li>
+                            <li class="list-group-item bg-transparent text-white border-secondary"><i class="fas fa-check-circle text-success me-2"></i> 
+                                <strong>Mantenibilidad:</strong> Fácil de actualizar con CSS centralizado.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white pt-3 pb-3 mt-2">
+      <div class="container text-center">
+        <address>
+          <p class="fw-bold mb-1">© 2025 Evolución del HTML</p>
+          <p class="small text-secondary mb-2"> Proyecto universitario de Tecnología Web </p>
+          <p>
+            <a href="mailto:osrivadeneira@utpl.edu.ec" class="link-warning text-decoration-none" >
+              <i class="fas fa-envelope"> </i> osrivadeneira@utpl.edu.ec
+            </a>
+          </p>
+        </address>
+        <div class="mt-2">
+          <!-- Facebook: Azul oficial -->
+          <a href="#" class="link-light text-primary fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <!-- Twitter/X: Azul claro -->
+          <a href="#" class="link-light text-info fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <!-- Instagram: Rosa/morado degradado (usa primary como base) -->
+          <a href="#" class="link-light text-danger fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts.js"></script>
+</body>
+</html>
