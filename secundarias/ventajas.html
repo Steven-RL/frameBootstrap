@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VentajasHTML5</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    
+</head>
+
+<body class="bg-light">
+    <!-- Barra de navegación Bootstrap responsive - Componente visual enriquecido -->
+    <!-- Componentes: navbar, navbar-expand-lg, sticky-top, menú colapsable responsive -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="../index.html#introduccion">
+                <i class="fab fa-html5"></i> HISTORIA DEL HTML
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lineatiempo.html"><i class="fas fa-history"></i> Línea de Tiempo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparativa.html"><i class="fas fa-chart-bar"></i> Comparativa</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="ventajas.html"><i class="fas fa-thumbs-up"></i> Ventajas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-warning py-5 mb-5 border-bottom border-5 border-warning text-center">
+        <div class="container py-2">
+            <h1 class="display-4 fw-bold mb-4">Ventajas de HTML5</h1>
+            <p class="lead text-white">Características revolucionarias que transformaron el desarrollo web moderno.</p><button class="btn btn-outline-warning btn-sm mt-3" data-bs-toggle="modal" data-bs-target="#advantagesModal">
+                <i class="fas fa-rocket me-2"></i>Ver resumen interactivo
+            </button>
+        </div>
+    </header>
+
+    <!-- Modal Bootstrap - Componente visual enriquecido interactivo -->
+    <!-- Componentes: modal, modal-dialog, modal-content, modal-header, modal-body, modal-footer, cards -->
+    <!-- Modal de Ventajas -->
+    <div class="modal fade" id="advantagesModal" tabindex="-1" aria-labelledby="advantagesModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-start border-5 border-success">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title" id="advantagesModalLabel"><i class="fas fa-star me-2"></i>Ventajas Clave de HTML5</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="card border-0 bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-success"><i class="fas fa-play-circle me-2"></i>Multimedia Nativa</h6>
+                                    <p class="card-text small">Reproducción de audio y video sin plugins Flash</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-success"><i class="fas fa-database me-2"></i>Web Storage</h6>
+                                    <p class="card-text small">Almacenamiento local en el navegador</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-success"><i class="fas fa-search me-2"></i>Semántica</h6>
+                                    <p class="card-text small">Etiquetas significativas para SEO y accesibilidad</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 bg-light">
+                                <div class="card-body">
+                                    <h6 class="card-title text-success"><i class="fas fa-mobile-alt me-2"></i>Responsive</h6>
+                                    <p class="card-text small">Diseño adaptable a cualquier dispositivo</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer bg-light">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container my-5">
+        
+        <section class="row mb-5 align-items-center">
+            <div class="col-lg-6">
+                <div class="p-4 bg-white shadow-sm rounded border-start border-4 border-warning">
+                    <h2 class="fw-bold mb-3">HTML5: Mucho más que etiquetas</h2>
+                    <p class="text-secondary">
+                        Representa una plataforma completa para el desarrollo de aplicaciones web modernas que rivaliza con tecnologías nativas. 
+                        Introduce capacidades multimedia, almacenamiento local y APIs poderosas.
+                    </p>
+                    <span class="badge rounded-pill bg-warning text-dark px-3 py-2 me-2" data-bs-toggle="tooltip" title="W3C - World Wide Web Consortium">Estándar Actual W3C</span>
+                    <span class="badge rounded-pill bg-success text-white px-3 py-2">Año 2014</span>
+                </div>    
+            </div>
+
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                <img src="https://static.3dissue.com/wp-content/uploads/2016/06/advantages-of-html5.jpg" 
+                     alt="Diagrama de capacidades" class="img-fluid rounded shadow-lg border border-5 border-white">
+            </div>
+        </section>
+
+        <hr class="my-4 border-4 border-black">
+
+        <section class="mb-5">
+            <h2 class="text-center mb-4 fw-bold">
+                <i class="fas fa-star me-2 text-warning"></i>Principales Ventajas de HTML5</h2>
+            <!-- Acordeón Bootstrap - Componente visual enriquecido plegable -->
+            <!-- Componentes: accordion, accordion-item, accordion-button, accordion-collapse, collapse, badges -->
+            <div class="accordion shadow-sm" id="accordionVentajas">
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                            <i class="fas fa-play-circle me-3 text-warning"></i> 1. Multimedia Nativa (Audio y Video)
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionVentajas">
+                        <div class="accordion-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p><strong>Ventaja:</strong> Reproducción directa sin plugins como Flash.</p>
+                                    <p><strong>Uso actual:</strong> YouTube, Netflix y Spotify usan etiquetas <code>&lt;video&gt;</code> y <code>&lt;audio&gt;</code>.</p>
+                                </div>
+                                <div class="col-md-6 bg-light p-3 rounded border-start border-4 border-success">
+                                    <p class="small mb-1 fw-bold text-success">Beneficios Técnicos:</p>
+                                    <ul class="small mb-0">
+                                        <li>Menor consumo de batería en móviles.</li>
+                                        <li>Mayor seguridad y control con JavaScript.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                            <i class="fas fa-database me-3 text-warning"></i> 2. Almacenamiento Local (Web Storage)
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionVentajas">
+                        <div class="accordion-body">
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <div class="card border-0 bg-light">
+                                        <div class="card-body">
+                                            <h6 class="card-subtitle mb-2 text-primary">
+                                                <i class="bi bi-star-fill me-2"></i>Ventaja:
+                                            </h6>
+                                            <p class="card-text mb-0">
+                                                Guardar datos en el navegador (localStorage) sin necesidad de bases de datos externas para tareas simples.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="card border-0 bg-light">
+                                        <div class="card-body">
+                                            <h6 class="card-subtitle mb-2 text-success">
+                                                <i class="bi bi-code-square me-2"></i>Ejemplo:
+                                            </h6>
+                                            <p class="card-text mb-0">
+                                                Google Docs guarda cambios automáticamente de forma offline usando esta tecnología.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                            <i class="fas fa-search me-3 text-warning"></i> 3. Elementos Semánticos
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionVentajas">
+                        <div class="accordion-body">
+                            <p>Etiquetas como <code>&lt;header&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;nav&gt;</code>, 
+                                <code>&lt;section&gt;</code> y <code>&lt;footer&gt;</code> permiten que Google entienda mejor tu sitio.</p>
+                            <p><strong>Ventajas:</strong></p>
+                            <span class="badge bg-primary">Mejora el SEO</span>
+                            <span class="badge bg-secondary">Accesibilidad mejorada</span>
+                            <span class="badge bg-success">Codigo más legible</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0 mb-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+                            <i class="fas fa-check-double me-3 text-warning"></i>4. Formularios Mejorados
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionVentajas">
+                        <div class="accordion-body bg-light">
+                            <div class="row g-3">
+                                <div class="col-12">
+                                    <div class="alert alert-info mb-3 border-start border-2 border-black">
+                                        <h6 class="alert-heading mb-2">
+                                            <i class="fas fa-lightbulb me-2"></i>Funcionalidad Principal:
+                                        </h6>
+                                        <p class="mb-0">
+                                            Validación nativa para emails, fechas y números. Esto reduce el código JavaScript necesario para validar datos de usuario.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-white">
+                                        <div class="card-body text-center">
+                                            <div class="text-warning fs-2 mb-2">
+                                                <i class="fas fa-envelope"></i>
+                                            </div>
+                                            <h6 class="card-title">Email</h6>
+                                            <p class="card-text small text-muted mb-0">
+                                                Validación automática de formato
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-white">
+                                        <div class="card-body text-center">
+                                            <div class="text-warning fs-2 mb-2">
+                                                <i class="fas fa-calendar-alt"></i>
+                                            </div>
+                                            <h6 class="card-title">Fechas</h6>
+                                            <p class="card-text small text-muted mb-0">
+                                                Selectores nativos del sistema
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100 border-0 bg-white">
+                                        <div class="card-body text-center">
+                                            <div class="text-warning fs-2 mb-2">
+                                                <i class="fas fa-hashtag"></i>
+                                            </div>
+                                            <h6 class="card-title">Números</h6>
+                                            <p class="card-text small text-muted mb-0">
+                                                Controles con límites nativos
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-dark text-white p-5 rounded-4 shadow-lg border-start border-warning border-5">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h3 class="fw-bold text-warning mb-3">5. Compatibilidad Móvil y PWA</h3>
+                    <p class="lead fs-6">HTML5 fue diseñado para dispositivos táctiles. Las <strong>Progressive Web Apps (PWAs)</strong> permiten que un sitio web se instale y funcione como una aplicación nativa.</p>
+                    <div class="d-flex gap-4 mt-4">
+                        <div class="text-center"><i class="fab fa-twitter fa-2x text-info"></i><br><small>Twitter Lite</small></div>
+                        <div class="text-center"><i class="fab fa-pinterest fa-2x text-danger"></i><br><small>Pinterest</small></div>
+                        <div class="text-center"><i class="fas fa-coffee fa-2x text-success"></i><br><small>Starbucks</small></div>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mt-4 mt-md-0">
+                    <i class="fas fa-mobile-alt display-1 text-warning"></i>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white pt-3 pb-3 mt-2">
+      <div class="container text-center">
+        <address>
+          <p class="fw-bold mb-1">© 2025 Evolución del HTML</p>
+          <p class="small text-secondary mb-2"> Proyecto universitario de Tecnología Web </p>
+          <p>
+            <a href="mailto:osrivadeneira@utpl.edu.ec" class="link-warning text-decoration-none" >
+              <i class="fas fa-envelope"> </i> osrivadeneira@utpl.edu.ec
+            </a>
+          </p>
+        </address>
+        <div class="mt-2">
+          <!-- Facebook: Azul oficial -->
+          <a href="#" class="link-light text-primary fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <!-- Twitter/X: Azul claro -->
+          <a href="#" class="link-light text-info fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <!-- Instagram: Rosa/morado degradado (usa primary como base) -->
+          <a href="#" class="link-light text-danger fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts.js"></script>
+</body>
+</html>
