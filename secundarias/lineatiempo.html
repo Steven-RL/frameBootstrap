@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LíneaTiempoHTML</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+
+<body class="bg-light">
+    <!-- Barra de navegación Bootstrap responsive - Componente visual enriquecido -->
+    <!-- Componentes: navbar, navbar-expand-lg, sticky-top, menú colapsable responsive -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="../index.html#introduccion">
+                <i class="fab fa-html5"></i> HISTORIA DEL HTML
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="lineatiempo.html"><i class="fas fa-history"></i> Línea de Tiempo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparativa.html"><i class="fas fa-chart-bar"></i> Comparativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ventajas.html"><i class="fas fa-thumbs-up"></i> Ventajas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-warning text-center py-5 mb-5 border-bottom border-5 border-warning">
+        <div class="container py-2">
+            <h1 class="display-4 fw-bold mb-4">Cronología del HTML</h1>
+            <p class="lead text-white">Un viaje desde 1991 hasta la revolución multimedia actual.</p>
+            <button class="btn btn-outline-warning btn-sm mt-3" data-bs-toggle="modal" data-bs-target="#timelineModal">
+                <i class="fas fa-info-circle me-2"></i>Mapa interactivo
+            </button>
+        </div>
+    </header>
+
+    <!-- Modal Bootstrap - Componente visual enriquecido interactivo -->
+    <!-- Componentes: modal, modal-dialog-scrollable, modal-content, modal-header, modal-body -->
+    <!-- Modal Timeline -->
+    <div class="modal fade" id="timelineModal" tabindex="-1" aria-labelledby="timelineModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content border-start border-5 border-warning">
+                <div class="modal-header bg-dark text-warning">
+                    <h5 class="modal-title" id="timelineModalLabel"><i class="fas fa-stream me-2"></i>Cronología Interactiva</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="timeline">
+                        <div class="timeline-item mb-3 pb-3 border-bottom">
+                            <span class="badge bg-secondary">1991</span>
+                            <strong> HTML 1.0</strong> - Primera versión por Tim Berners-Lee con 18 etiquetas básicas.
+                        </div>
+                        <div class="timeline-item mb-3 pb-3 border-bottom">
+                            <span class="badge bg-info">1995</span>
+                            <strong> HTML 2.0</strong> - Introducción de formularios e imágenes.
+                        </div>
+                        <div class="timeline-item mb-3 pb-3 border-bottom">
+                            <span class="badge bg-primary">1997</span>
+                            <strong> HTML 3.2</strong> - Soporte para tablas y scripts.
+                        </div>
+                        <div class="timeline-item mb-3 pb-3 border-bottom">
+                            <span class="badge bg-warning text-dark">1999</span>
+                            <strong> HTML 4.01</strong> - Era moderna de CSS.
+                        </div>
+                        <div class="timeline-item mb-3 pb-3 border-bottom">
+                            <span class="badge bg-success">2000</span>
+                            <strong> XHTML 1.0</strong> - Sintaxis XML estricta.
+                        </div>
+                        <div class="timeline-item">
+                            <span class="badge bg-danger">2014</span>
+                            <strong> HTML5</strong> - Revolución multimedia actual.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container">
+        
+        <section class="row mb-5 g-4 align-items-center">
+            <div class="col-lg-6">
+                <div class="p-4 bg-white shadow-sm rounded border-bottom border-4 border-warning">
+                    <h2 class="h3 fw-bold mb-3 border-bottom pb-2" >
+                        <i class="fas fa-timeline text-warning"></i> Cronología del HTML</h2>
+                    <p>Esta sección presenta una línea de tiempo detallada que documenta la evolución de HTML desde su concepción inicial como un sistema simple de intercambio de documentos científicos.</p>
+                    <p class="mb-0">Cada versión representa un salto significativo en capacidades, permitiendo que hoy disfrutemos de una web rica en aplicaciones y contenido interactivo.</p>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://cdn.educba.com/academy/wp-content/uploads/2019/07/Versions-of-Html.png" alt="Versiones de html" class="img-fluid rounded shadow">
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="text-center mb-4 fw-bold"><i class="fas fa-stream text-warning"></i> Evolución Cronológica</h2>
+            <!-- Sistema de grillas Bootstrap (Grid System) con cards -->
+            <!-- Componentes: row, col-md-6, col-lg-4, card, border-start, badges, shadow-sm -->
+            <div class="row g-4"> 
+                <div class="col-md-6 col-lg-4"> 
+                    <div class="card h-100 shadow-sm border-0 border-start border-5 border-warning">
+                        <div class="card-body">
+                            <span class="badge rounded-pill bg-body-secondary text-dark mb-2 py-2 px-3">1991</span>
+                            <h4 class="card-title fw-bold">HTML 1.0 <span class="badge bg-secondary ms-2">Inicial</span></h4>
+                            <p class="small text-muted mb-3"><i class="fas fa-user-edit"></i> Tim Berners-Lee (CERN)</p>
+                            <ul class="card-text small list-unstyled">
+                                <li><i class="fas fa-check-circle text-success me-2"></i> 18 etiquetas iniciales.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Estructura básica (&lt;html&gt;).</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Hipervínculos (&lt;a&gt;).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 border-start border-5 border-warning">
+                        <div class="card-body">
+                            <span class="badge rounded-pill bg-body-secondary text-dark mb-2 py-2 px-3">1995</span>
+                            <h4 class="card-title fw-bold">HTML 2.0 <span class="badge bg-info ms-2">Estándar</span></h4>
+                            <p class="small text-muted mb-3"><i class="fas fa-building"></i> Organismo: IETF</p>
+                            <ul class="card-text small list-unstyled">
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Introducción de formularios.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Soporte para imágenes.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Tablas iniciales.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 border-start border-5 border-warning">
+                        <div class="card-body">
+                            <span class="badge rounded-pill bg-body-secondary text-dark mb-2 py-2 px-3">1997</span>
+                            <h4 class="card-title fw-bold">HTML 3.2 <span class="badge bg-primary ms-2">Avance</span></h4>
+                            <p class="small text-muted mb-3"><i class="fas fa-globe"></i> Organismo: W3C</p>
+                            <ul class="card-text small list-unstyled">
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Applets de Java y Scripts.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Tablas complejas.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Inicios de CSS.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 border-start border-5 border-warning">
+                        <div class="card-body">
+                            <span class="badge rounded-pill bg-body-secondary text-dark mb-2 py-2 px-3">1999</span>
+                            <h4 class="card-title fw-bold">HTML 4.01 <span class="badge bg-warning ms-2 text-dark">Moderno</span></h4>
+                            <p class="small text-muted mb-3"><i class="fas fa-laptop-code"></i> Era Moderna CSS</p>
+                            <ul class="card-text small list-unstyled">
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Separación diseño/contenido.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Soporte robusto de Estilos.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Iframe y objetos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 border-start border-5 border-warning">
+                        <div class="card-body">
+                            <span class="badge rounded-pill bg-body-secondary text-dark mb-2 py-2 px-3">2000</span>
+                            <h4 class="card-title fw-bold">XHTML 1.0 <span class="badge bg-info ms-2">Estricto</span></h4>
+                            <p class="small text-muted mb-3"><i class="fas fa-code"></i> Sintaxis Estricta</p>
+                            <ul class="card-text small list-unstyled">
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Basado en XML.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Etiquetas cerradas.</li>
+                                <li><i class="fas fa-check-circle text-success me-2"></i> Sintaxis en minúsculas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow border-0 border-start border-5 border-danger">
+                        <div class="card-body">                        
+                            <span class="badge rounded-pill bg-danger text-white mb-2 py-2 px-3" data-bs-toggle="tooltip" title="Estándar actual">2014</span>
+                            <h4 class="card-title fw-bold">HTML5 <span class="badge bg-danger ms-2" data-bs-toggle="tooltip" title="Especificación Vigente">Actual</span></h4>
+                            <p class="small text-muted mb-3"><i class="fas fa-rocket"></i> Revolución Actual</p>
+                            <ul class="card-text small list-unstyled">
+                                <li><i class="fas fa-check-circle text-danger me-2"></i> Semántica avanzada.</li>
+                                <li><i class="fas fa-check-circle text-danger me-2"></i> Multimedia Nativo.</li>
+                                <li><i class="fas fa-check-circle text-danger me-2"></i> APIs y Geolocalización.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="my-2 pb-5">
+            <h2 class="text-center fw-bold mb-4"><i class="fas fa-clock text-info"></i> Datos Importantes en la Historia del HTML</h2>
+            <!-- Tabla responsiva Bootstrap con badges contextuales -->
+            <!-- Componentes: table-responsive, table, table-hover, table-bordered, badges con colores -->
+            <div class="table-responsive shadow rounded">
+                <table class="table table-hover table-bordered align-middle mb-0 bg-white">
+                    <thead class="table-warning">
+                        <tr>
+                            <th class="text-center">Año <span data-bs-toggle="tooltip" title="Año de lanzamiento"><i class="fas fa-calendar"></i></span></th>            
+                            <th class="text-center">Versión <span data-bs-toggle="tooltip" title="Versión del Html"><i class="fas fa-tag"></i></span></th>
+                            <th class="text-center">Innovación <span data-bs-toggle="tooltip" title="Cambios principales"><i class="fas fa-lightbulb"></i></span></th>
+                            <th class="text-center">Impacto <span data-bs-toggle="tooltip" title="Efectos en la Web"><i class="fas fa-bolt"></i></span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="text-center fw-bold"><span class="badge bg-secondary">1991</span></td><td><span class="badge bg-warning text-dark">HTML 1.0</span></td><td>Creación del lenguaje</td><td><span class="badge bg-success">Nacimiento Web</span></td></tr>
+                        <tr><td class="text-center fw-bold"><span class="badge bg-info">1995</span></td><td><span class="badge bg-primary">HTML 2.0</span></td><td>Formularios e imágenes</td><td><span class="badge bg-info">Web interactiva</span></td></tr>
+                        <tr><td class="text-center fw-bold"><span class="badge bg-primary">1997</span></td><td><span class="badge bg-info">HTML 3.2</span></td><td>Tablas y scripts</td><td><span class="badge bg-warning text-dark">Diseños complejos</span></td></tr>
+                        <tr><td class="text-center fw-bold"><span class="badge bg-warning text-dark">1999</span></td><td><span class="badge bg-success">HTML 4.01</span></td><td>Separación contenido/estilo</td><td><span class="badge bg-success">Era moderna CSS</span></td></tr>
+                        <tr><td class="text-center fw-bold"><span class="badge bg-success">2000</span></td><td><span class="badge bg-info">XHTML 1.0</span></td><td>Sintaxis XML estricta</td><td><span class="badge bg-primary">Estandarización</span></td></tr>
+                        <tr class="table-danger text-dark">
+                            <td class="text-center fw-bold"><span class="badge bg-danger">2014</span></td>
+                            <td><span class="badge bg-danger fs-6 px-3 py-2">HTML5</span></td>
+                            <td><strong>Semántica y multimedia</strong></td>
+                            <td><span class="badge bg-success fs-6">Aplicaciones Web</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white pt-3 pb-3 mt-2">
+      <div class="container text-center">
+        <address>
+          <p class="fw-bold mb-1">© 2025 Evolución del HTML</p>
+          <p class="small text-secondary mb-2"> Proyecto universitario de Tecnología Web </p>
+          <p>
+            <a href="mailto:osrivadeneira@utpl.edu.ec" class="link-warning text-decoration-none" >
+              <i class="fas fa-envelope"> </i> osrivadeneira@utpl.edu.ec
+            </a>
+          </p>
+        </address>
+        <div class="mt-2">
+          <!-- Facebook: Azul oficial -->
+          <a href="#" class="link-light text-primary fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <!-- Twitter/X: Azul claro -->
+          <a href="#" class="link-light text-info fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <!-- Instagram: Rosa/morado degradado (usa primary como base) -->
+          <a href="#" class="link-light text-danger fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts.js"></script>
+</body>
+</html>
