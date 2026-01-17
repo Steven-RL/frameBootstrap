@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Suscripción</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    
+</head>
+<body class="bg-light">
+
+    <!-- Barra de navegación Bootstrap responsive - Componente visual enriquecido -->
+    <!-- Componentes: navbar, navbar-expand-lg, sticky-top, menú colapsable en móvil -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="../index.html">
+                <i class="fab fa-html5"></i> HISTORIA DEL HTML
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lineatiempo.html"><i class="fas fa-history"></i> Línea de Tiempo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparativa.html"><i class="fas fa-chart-bar"></i> Comparativa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ventajas.html"><i class="fas fa-thumbs-up"></i> Ventajas</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-warning py-5 mb-5 border-bottom border-5 border-warning text-center">
+        <div class="container py-2">
+            <h1 class="display-4 fw-bold mb-4">Contacto y Suscripción</h1>
+            <p class="lead text-white mb-0">Mantente informado sobre las últimas novedades en HTML.</p>
+            <button class="btn btn-outline-warning btn-sm mt-3" data-bs-toggle="modal" data-bs-target="#welcomeModal">
+                <i class="fas fa-bell me-2"></i>¿Primera vez aquí?
+            </button>
+        </div>
+    </header>
+
+    <!-- Modal Bootstrap - Componente visual enriquecido interactivo -->
+    <!-- Componentes: modal, modal-dialog, modal-content, modal-header, modal-body, modal-footer, btn-close -->
+    <!-- Modal de Bienvenida -->
+    <div class="modal fade" id="welcomeModal" tabindex="-1" aria-labelledby="welcomeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-start border-5 border-warning">
+                <div class="modal-header bg-dark text-warning">
+                    <h5 class="modal-title" id="welcomeModalLabel"><i class="fas fa-star me-2"></i>¡Bienvenido!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Este formulario está diseñado para captar tus consultas y mantente suscrito a nuestras actualizaciones sobre <strong>HTML5</strong>.</p>
+                    <div class="alert alert-info alert-dismissible fade show" role="alert">
+                        <i class="fas fa-info-circle me-2"></i>
+                        <strong>Tip:</strong> Los campos marcados con <span class="text-danger">*</span> son obligatorios.
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                    <p><small class="text-secondary">Estimamos que el formulario toma <strong>2-3 minutos</strong> en completarse.</small></p>
+                </div>
+                <div class="modal-footer bg-light">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-warning" data-bs-dismiss="modal">¡Entendido!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container my-5">
+        <div class="row g-5">
+            
+            <div class="col-lg-5">
+                <div class="p-4 bg-white shadow-sm rounded border-start border-4 border-warning">
+                    <h2 class="fw-bold mb-4"><i class="fas fa-contact-card me-2 "></i>Ponte en Contacto</h2>
+                    <p class="text-secondary">
+                        Valoramos tu opinión y estamos comprometidos con proporcionar información técnica precisa. Envíanos tus sugerencias o suscríbete a nuestro boletín.
+                    </p>
+                </div>
+                    <div class="my-4">
+                        <img src="https://previews.123rf.com/images/magurok/magurok1610/magurok161000085/66078771-learn-html-and-css-learn-javascript-and-php-flat-illustration-concepts-templates-set-flat-design.jpg" 
+                            alt="HTML5 Concept" class="img-fluid rounded shadow">
+                    </div>
+                    
+                    <div class="card mt-5 border-0 shadow-sm">
+                        <div class="card-body">
+                            <div class="p-4 bg-white shadow-sm rounded border-end border-bottom border-3 border-warning">
+                                <h4 class="fw-bold mb-3 text-info-emphasis"><i class="fas fa-comments me-2 text-warning"></i>Preguntas Frecuentes</h4>
+
+                                <div class="list-group list-group-flush small">
+                                    
+                                    <div class="list-group-item px-0">
+                                        <strong>¿Necesito conocimientos previos para entender el contenido?</strong><br>
+                                        No es necesario, el sitio está diseñado para todos los niveles, desde principiantes hasta profesionales.
+                                    </div>
+                                    <div class="list-group-item px-0">
+                                        <strong>¿Puedo usar este material con fines educativos?</strong><br>
+                                        Sí, el contenido es de uso educativo libre. Solo citamos apropiadamente la fuente.
+                                    </div>
+                                    <div class="list-group-item px-0">
+                                        <strong>¿Ofrecen certificaciones o cursos?</strong><br>
+                                        Actualmente solo ofrecemos contenido informativo. Las certificaciones están en desarrollo.
+                                    </div>
+                                </div>
+                            </div>    
+                        </div>
+                    </div>
+            </div>
+
+            <div class="col-lg-7">
+                <!-- Formulario validado Bootstrap - Componente visual enriquecido con validación -->
+                <!-- Componentes: form, form-control, form-select, textarea, fieldset, badges, tooltips, validación -->
+                <div class="form-section">
+                    <h3 class="fw-bold mb-4 text-primary"><i class="fas fa-paper-plane me-2"></i>Envíanos tus Consultas</h3>
+                    <form id="contactForm" class="needs-validation" novalidate>
+                        
+                        <fieldset class="mb-4">
+                            <legend class="h6 fw-bold text-uppercase text-muted border-bottom pb-2">Información Personal</legend>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">
+                                        Nombre Completo 
+                                        <span class="text-danger" data-bs-toggle="tooltip" title="Campo obligatorio">*</span>
+                                    </label>
+                                    <input type="text" class="form-control" id="nombre" required minlength="3" placeholder="Juan Pérez">
+                                    <div class="valid-feedback">
+                                        <i class="fas fa-check-circle text-success me-1"></i>Nombre válido.
+                                    </div>
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa un nombre (mínimo 3 caracteres).
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">
+                                        Correo Electrónico 
+                                        <span class="text-danger" data-bs-toggle="tooltip" title="Formato: ejemplo@correo.com">*</span>
+                                    </label>
+                                    <input type="email" class="form-control" id="correo" required placeholder="ejemplo@correo.com">
+                                    <div class="valid-feedback">
+                                        <i class="fas fa-check-circle text-success me-1"></i>Email válido.
+                                    </div>
+                                    <div class="invalid-feedback">
+                                        Por favor ingresa un correo válido.
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">
+                                        Teléfono
+                                        <span class="badge bg-info ms-2" data-bs-toggle="tooltip" title="Formato: 0999999999">Opcional</span>
+                                    </label>
+                                    <input type="tel" class="form-control" id="telefono" pattern="[0-9]{10}" placeholder="0999999999">
+                                    <small class="form-text text-muted">Formato: 10 dígitos</small>
+                                    <div class="invalid-feedback">
+                                        Teléfono debe tener 10 dígitos.
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">
+                                        Edad
+                                        <span class="badge bg-secondary ms-2">Opcional</span>
+                                    </label>
+                                    <input type="number" class="form-control" id="edad" min="13" max="120" placeholder="25">
+                                    <small class="form-text text-muted">Entre 13 y 120 años</small>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="mb-4">
+                            <legend class="h6 fw-bold text-uppercase text-muted border-bottom pb-2">Área de Interés</legend>
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    Tema de Consulta 
+                                    <span class="text-danger" data-bs-toggle="tooltip" title="Selecciona uno de los temas disponibles">*</span>
+                                </label>
+                                <select class="form-select" id="tema" required>
+                                    <option value="">Selecciona una opción</option>
+                                    <option>HTML5 y características modernas</option>
+                                    <option>Semántica web</option>
+                                    <option>Accesibilidad web</option>
+                                    <option>Otro tema</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Por favor selecciona un tema.
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label d-block">
+                                    Nivel de Experiencia 
+                                    <span class="text-danger" data-bs-toggle="tooltip" title="Selecciona tu nivel actual">*</span>
+                                </label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="exp" id="p1" value="principiante" required>
+                                    <label class="form-check-label" for="p1">Principiante</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="exp" id="p2" value="avanzado">
+                                    <label class="form-check-label" for="p2">Avanzado</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="exp" id="p3" value="profesional">
+                                    <label class="form-check-label" for="p3">Profesional</label>
+                                </div>
+                                <div class="invalid-feedback d-block">
+                                    Por favor selecciona tu nivel.
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="mb-4">
+                            <legend class="h6 fw-bold text-uppercase text-muted border-bottom pb-2">Tu Mensaje</legend>
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    Consulta o Comentario 
+                                    <span class="text-danger" data-bs-toggle="tooltip" title="Mínimo 10 caracteres">*</span>
+                                </label>
+                                <textarea class="form-control" id="mensaje" rows="4" required minlength="10" placeholder="Escribe aquí..."></textarea>
+                                <small class="form-text text-muted">Caracteres mínimos: 10</small>
+                                <div class="invalid-feedback d-block">
+                                    El mensaje debe tener al menos 10 caracteres.
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="mb-4">
+                            <legend class="h6 fw-bold text-uppercase text-muted border-bottom pb-2">Preferencias</legend>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="suscripcion" checked>
+                                <label class="form-check-label" for="suscripcion">
+                                    <i class="fas fa-envelope me-2"></i>Deseo suscribirme al boletín informativo
+                                </label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="terminos" required>
+                                <label class="form-check-label" for="terminos">
+                                    <span class="text-danger">*</span> Acepto términos y condiciones
+                                </label>
+                                <div class="invalid-feedback d-block">
+                                    Debes aceptar los términos.
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                            <button type="submit" class="btn btn-warning px-5 fw-bold">
+                                <i class="fas fa-paper-plane me-2"></i>Enviar Formulario
+                            </button>
+                            <button type="reset" class="btn btn-outline-secondary px-4">
+                                <i class="fas fa-redo me-2"></i>Limpiar
+                            </button>                    
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-5 pt-5 border-top">
+            <h3 class="fw-bold mb-4 text-center"><i class="fas fa-book me-2 text-info"></i>Referencias Bibliográficas</h3>
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+                <div class="col">
+                    <div class="border-bottom border-3 border-warning ps-4 pb-3">
+                        <strong>Torres Guarnizo, D. A. (2020)</strong>. <em>Diagramación y diseño digital</em>. Ediloja. 
+                        <a href="http://www.ediloja.com.ec" target="_blank" class="text-decoration-none">Visitar sitio</a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="border-bottom border-3 border-warning ps-4 pb-3">
+                        <strong>Manz. (2025)</strong>. Lenguaje HTML - HTML en español. <em>Lenguajehtml.com</em>. 
+                        <a href="https://lenguajehtml.com/html/" target="_blank" class="text-decoration-none">Ir a la guía</a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="border-bottom border-3 border-warning ps-4 pb-3">
+                        <strong>Montecillo, A. (2023)</strong>. Guía básica HTML 5 | Inicio. <em>Guiahtml.com</em>. 
+                        <a href="https://guiahtml.com/index.html" target="_blank" class="text-decoration-none">Explorar la guía</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white pt-3 pb-3 mt-2">
+      <div class="container text-center">
+        <address>
+          <p class="fw-bold mb-1">© 2025 Evolución del HTML</p>
+          <p class="small text-secondary mb-2"> Proyecto universitario de Tecnología Web </p>
+          <p>
+            <a href="mailto:osrivadeneira@utpl.edu.ec" class="link-warning text-decoration-none" >
+              <i class="fas fa-envelope"> </i> osrivadeneira@utpl.edu.ec
+            </a>
+          </p>
+        </address>
+        <div class="mt-2">
+          <!-- Facebook: Azul oficial -->
+          <a href="#" class="link-light text-primary fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <!-- Twitter/X: Azul claro -->
+          <a href="#" class="link-light text-info fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <!-- Instagram: Rosa/morado degradado (usa primary como base) -->
+          <a href="#" class="link-light text-danger fs-3 mx-2 text-decoration-none transition-all">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts.js"></script>
